@@ -2,7 +2,7 @@ This section will contain the project updation.
 
 ## Sprint_1 - Scrum Updates
 
-| Scrum   | Date       | Task Description                        | Status     |  Errors/Issues                                | Solution |
+| Scrum   | Date       | Task Description                        | Status     |  Errors                                | Solution |
 |---------|------------|-----------------------------------------|------------|-------------------------------------------------|------------------|
 | Scrum_1 | 11-04-2025 | Set up Laravel project and database     | Completed  | Faced database related issue in setting laravel |  Modified .env file,updated database name and changed port.|       
 | Scrum_2 | 15-04-2025 | Created user dashboard/interface,imported templates and modified them | Completed  | No error faced    |             |
