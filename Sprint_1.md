@@ -6,5 +6,5 @@ This section will contain the project updation.
 |---------|------------|-----------------------------------------|------------|-------------------------------|
 | Scrum_1 |  |      | Completed  |                  |
 | Scrum_2 |  |     | In Progress|       |
-| Scrum_3 |  | I                     |   |
+| Scrum_3 |  | I                     |   
 | Scrum_4 |  |                         |   |               |
